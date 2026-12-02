@@ -69,7 +69,7 @@
                 <h2>Fleet Overview</h2>
                 <p>Monitor all campus rover activities</p>
             </div>
-            <span class="live-tag">. LIVE MONITORING</span>
+            <span class="live-tag">🟢 LIVE MONITORING</span>
         </section>
         <section class="panel" id="fleet">
             <div class="panel-title">
@@ -96,8 +96,74 @@
                 </table>
             </div>
             <p class="table-note">Select a Rover row to view its sensor ratings Telemetry history</p>                 
-        </section>      
+        </section> 
+        <section class="dashboard-grid">
+            <article class="panel" id="telementary">
+              <div class="panel-title">
+                <div>
+                  <h2>Rover Telementary</h2>
+                  <p>Live Sensor Readings</p>
+                </div>
+             <span class="live-tag">🟢 LIVE</span>
+              </div>
+              <div class="metric-heading">
+                <h3>Selected Rover</h3>
+               <span id="selected-rover-lable">R-01</span>
+               </div>
+               <div>
+                <div class="sensor-grid">
+                  <div class="sensor-card">
+                    <span>Battery</span>
+                    <strong id="battery-value">92%</strong>
+                  </div>
+                  <div class="sensor-card">
+                    <span>Temperature</span>
+                    <strong id="temperature-value">32°C</strong>
+                  </div>
+                  <div class="sensor-card">
+                    <span>Sonar Distance</span>
+                    <strong id="sonar-value">120cm</strong>
+                  </div>
+                  <div class="sensor-card">
+                    <span>Speed</span>
+                    <strong id="speed-value">1.4m/s</strong>
+                  </div>
+            </div>    
+            <div class="metric-heading">
+                <h3>Telemetry History</h3>
+                <select id="metric-select">
+                    <option value="zone">Zone</option>
+                    <option value="status">Status</option>
+                    <option value="Battery">Battery</option>
+                    <option value="temperature">temperature</option>
+                    <option value="sonar">Sonar Distance</option>
+                    <option value="speed">Speed</option>
+            </div> 
+            </select>
+                </div>
+                <canvas id="telementary-chart"></canvas>
+                <div class="metric-note">
+                  sensor values are simulated and update automatically
+                   </div>
+              </article>
+              <article class="panel" id="zones">
+                <div class="panel-title">
+                  <div>
+                    <h2>Campus Zones</h2>
+                    <p>Rover operating locations</p>
+                  </div>
+                   </div>
+                   <div class="zone-grid">
+                    <div class="zone-card">Library</div>
+                     <div class="zone-card">Admin Block</div>
+                     <div class="zone-card">R&D Block</div>
+                     <div class="zone-card">Hostel Gate</div>
+                     <div class="zone-card">Food Court</div>
+                     <div class="zone-card">Sports Arena</div>
+                   </div>
+                </article>
+                </div>
     </main>
- <script src="script.js"></script>
+ <script src="Script JS.java"></script>
     </body>
 </html>
